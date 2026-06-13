@@ -607,10 +607,10 @@ h3 {
 }
 
 .hero-card {
-  border: 1px solid var(--line);
+  border: 0;
   border-radius: var(--radius);
   background: var(--white);
-  box-shadow: 0 2px 8px rgba(63, 63, 63, 0.08);
+  box-shadow: 0 16px 36px rgba(23, 69, 120, 0.14);
   overflow: hidden;
 }
 
