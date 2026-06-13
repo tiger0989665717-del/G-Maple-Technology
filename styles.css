@@ -56,10 +56,7 @@ a {
 }
 
 .logo-gate::before {
-  position: absolute;
-  inset: 9vh 6vw;
-  border: 1px solid rgba(47, 96, 162, 0.22);
-  border-radius: 18px;
+  display: none;
   content: "";
 }
 
